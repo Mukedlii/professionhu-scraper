@@ -7,5 +7,9 @@
     "buildTag": "latest",
     "dockerfile": "./Dockerfile",
     "readme": "./README.md",
-    "input": "./INPUT_SCHEMA.json"
+    "input": "./INPUT_SCHEMA.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
 }

@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Profession.hu Job Scraper",
+  "description": "One dataset row per scraped job listing from profession.hu.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Job listings",
+      "description": "Dataset containing all scraped job listings",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

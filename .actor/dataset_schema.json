@@ -1,0 +1,110 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "nullable": true,
+        "description": "Job title",
+        "example": "Software Developer"
+      },
+      "company": {
+        "type": "string",
+        "nullable": true,
+        "description": "Hiring company name",
+        "example": "Example Kft."
+      },
+      "location": {
+        "type": "string",
+        "nullable": true,
+        "description": "Job location",
+        "example": "Budapest"
+      },
+      "salary": {
+        "type": "string",
+        "nullable": true,
+        "description": "Salary information as shown in the listing (empty if not shown)",
+        "example": ""
+      },
+      "jobType": {
+        "type": "string",
+        "nullable": true,
+        "description": "Job type / employment form as shown in the listing (empty if not shown)",
+        "example": ""
+      },
+      "link": {
+        "type": "string",
+        "nullable": true,
+        "description": "Full URL of the job listing on profession.hu",
+        "example": "https://www.profession.hu/allas/example"
+      },
+      "postedAt": {
+        "type": "string",
+        "nullable": true,
+        "description": "Posting date as shown in the listing (empty if not shown)",
+        "example": ""
+      },
+      "scrapedAt": {
+        "type": "string",
+        "nullable": true,
+        "description": "ISO timestamp of when the listing was scraped",
+        "example": "2026-12-16T00:00:00.000Z"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "title",
+          "company",
+          "location",
+          "salary",
+          "jobType",
+          "link",
+          "postedAt",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "company": {
+            "label": "Company",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "salary": {
+            "label": "Salary",
+            "format": "text"
+          },
+          "jobType": {
+            "label": "Job type",
+            "format": "text"
+          },
+          "link": {
+            "label": "Link",
+            "format": "link"
+          },
+          "postedAt": {
+            "label": "Posted",
+            "format": "text"
+          },
+          "scrapedAt": {
+            "label": "Scraped",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}
